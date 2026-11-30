@@ -26,7 +26,7 @@ export const leadership: TeamMember[] = [
     role: "Founder / CEO",
     photo: "/team/moronkeji-ceo-color.jpg",
     frame: { scale: 1.25, y: -8 },
-    bio: "Moronkeji Oluwagbotemi is the Founder of Mebi Technology and a Master of Science holder in Software Engineering from Lead City University, having also earned a Bachelor of Science in Computer Science from McPherson University. He has professional experience spanning project management, IT infrastructure support, and digital marketing from organizations such as the International Institute of Tropical Agriculture (IITA) and Lead City University. He specializes in technical troubleshooting, system administration, problem-solving, and cross-functional team leadership, with a strong focus on delivering cutting-edge software solutions. He is passionate about driving target-oriented initiatives, building reliable IT environments, and leveraging technology to solve business problems.",
+    bio: "Moronkeji Oluwagbotemi is the Founder of MEBI Technology and a Master of Science holder in Software Engineering from Lead City University, having also earned a Bachelor of Science in Computer Science from McPherson University. He has professional experience spanning project management, IT infrastructure support, and digital marketing from organizations such as the International Institute of Tropical Agriculture (IITA) and Lead City University. He specializes in technical troubleshooting, system administration, problem-solving, and cross-functional team leadership, with a strong focus on delivering cutting-edge software solutions. He is passionate about driving target-oriented initiatives, building reliable IT environments, and leveraging technology to solve business problems.",
   },
   {
     slug: "akanbi-ayorinde",
@@ -34,7 +34,7 @@ export const leadership: TeamMember[] = [
     role: "Co-Founder / COO",
     photo: "/team/ayo-coo-color-v2.jpg",
     frame: { scale: 1.0, y: -10.1 },
-    bio: "Akanbi Ayorinde is a Co-Founder and COO at Mebi Technology and a graduate of Landmark University with experience in leading multi-region initiatives, driving business growth, and managing strategic partnerships across Sub-Saharan Africa. He specializes in programme management, budgeting, operational efficiency, stakeholder engagement, and CRM systems, with strengths in process optimization and cross-functional team leadership. He is passionate about scaling digital programs, business growth, and data-driven decision-making.",
+    bio: "Akanbi Ayorinde is a Co-Founder and COO at MEBI Technology and a graduate of Landmark University with experience in leading multi-region initiatives, driving business growth, and managing strategic partnerships across Sub-Saharan Africa. He specializes in programme management, budgeting, operational efficiency, stakeholder engagement, and CRM systems, with strengths in process optimization and cross-functional team leadership. He is passionate about scaling digital programs, business growth, and data-driven decision-making.",
   },
   {
     slug: "bolaji-oluwatobi",
@@ -50,7 +50,7 @@ export const leadership: TeamMember[] = [
     role: "Legal Lead",
     photo: "/team/abiola-legal-lead-color.png",
     frame: { scale: 1.27, y: -21.5 },
-    bio: "Ayoola Abiola is the Secretary & Legal Lead at Mebi Technology with experience handling legal and administrative matters, drafting business agreements, and supporting corporate governance. She specializes in reviewing contracts such as Statements of Work (SOWs) and Service Level Agreements (SLAs), managing company records, and conducting legal research to ensure operational compliance. She is detail-oriented, analytical, and committed to supporting sound decision-making through structured documentation, corporate secretarial support, and effective contract management.",
+    bio: "Ayoola Abiola is the Secretary & Legal Lead at MEBI Technology with experience handling legal and administrative matters, drafting business agreements, and supporting corporate governance. She specializes in reviewing contracts such as Statements of Work (SOWs) and Service Level Agreements (SLAs), managing company records, and conducting legal research to ensure operational compliance. She is detail-oriented, analytical, and committed to supporting sound decision-making through structured documentation, corporate secretarial support, and effective contract management.",
   },
   {
     slug: "emele-ralph-kelechi",
@@ -58,7 +58,7 @@ export const leadership: TeamMember[] = [
     role: "Marketing Lead",
     photo: "/team/kc-marketing-lead-color-v2.jpg",
     frame: { scale: 1.19, y: -12, x: 10 },
-    bio: "Emele-Ralph Kelechi is the Marketing Lead at Mebi Technology with experience owning brand strategy, integrated marketing plans, and cross-functional communications. She specializes in translating business objectives into structured content systems and high-growth digital campaigns, with strengths in social media management, brand positioning, and creative direction. She is passionate about connecting people with brands through creative execution, clear editorial calendars, and data-driven storytelling.",
+    bio: "Emele-Ralph Kelechi is the Marketing Lead at MEBI Technology with experience owning brand strategy, integrated marketing plans, and cross-functional communications. She specializes in translating business objectives into structured content systems and high-growth digital campaigns, with strengths in social media management, brand positioning, and creative direction. She is passionate about connecting people with brands through creative execution, clear editorial calendars, and data-driven storytelling.",
   },
   {
     slug: "oyegunle-olawale",
@@ -71,9 +71,9 @@ export const leadership: TeamMember[] = [
   {
     slug: "adeyemi-dennis",
     name: "Adeyinka Dennis",
-    role: "Product Design Lead",
+    role: "Product & Design Lead",
     photo: "/team/dennis-product-design-lead-v2.jpg",
-    bio: "Adeyinka Dennis is the Lead Product Designer at Mebi Technology with experience owning the complete design process from product requirements and planning to QA and developer handoff. He specializes in turning business goals and user needs into intuitive interfaces, with strengths in user experience, problem-solving, and practical design contexts. He is passionate about creating simple, purposeful digital products that remove unnecessary user decisions.",
+    bio: "Adeyinka Dennis is the Lead Product Designer at MEBI Technology with experience owning the complete design process from product requirements and planning to QA and developer handoff. He specializes in turning business goals and user needs into intuitive interfaces, with strengths in user experience, problem-solving, and practical design contexts. He is passionate about creating simple, purposeful digital products that remove unnecessary user decisions.",
   },
   {
     slug: "aniviye-iyanuoluwa",
@@ -90,6 +90,7 @@ export const staff: TeamMember[] = [
     name: "Odubona Temidayo",
     role: "Graphics Designer",
     photo: "/team/dayo-graphics-designer-v2.jpg",
+    frame: { scale: 1.2, y: 0, x: 10 },
     bio: "Odubona Temidayo is a creative professional with experience in graphic design, branding, photography, and videography. Through his work in digital media and clothing brands, he combines visual creativity with practical branding skills to develop engaging content and distinctive brand identities. He also holds a Higher National Diploma in Public Administration and is an Associate Chartered Public Administrator.",
   },
   {
@@ -104,6 +105,7 @@ export const staff: TeamMember[] = [
     name: "Banjo Ifeoluwa",
     role: "Social Media Manager",
     photo: "/team/ife-social-media-manager-v2.jpg",
+    frame: { scale: 1.2, y: 0, x: 10 },
     bio: "Banjo Ifeoluwa is a Social Media Manager at MEBI Technology with experience in social media content planning, content development, and brand communication. She specializes in organizing content calendars, writing audience-focused captions, and aligning social media initiatives with business objectives. A History and International Studies student at the University of Lagos and a graduate of the Hajime Digital Marketing programme, she is passionate about creative execution, strengthening brand visibility, and driving meaningful digital growth.",
   },
   {
@@ -133,7 +135,7 @@ export const staff: TeamMember[] = [
     name: "Bolarinwa Oluwasemilore",
     role: "Admin Officer",
     photo: "/team/semilore-admin-officer-v2.jpg",
-    bio: "Bolarinwa Oluwasemilore is the Administrative Officer at Mebi Technology with experience providing operational support, coordinating team activities, and facilitating internal communication. She specializes in maintaining organizational records, coordinating meetings, and supporting smooth company workflows. She is proactive, detail-oriented, and passionate about keeping teams organized through effective administrative management, volunteer onboarding, and structured documentation.",
+    bio: "Bolarinwa Oluwasemilore is the Administrative Officer at MEBI Technology with experience providing operational support, coordinating team activities, and facilitating internal communication. She specializes in maintaining organizational records, coordinating meetings, and supporting smooth company workflows. She is proactive, detail-oriented, and passionate about keeping teams organized through effective administrative management, volunteer onboarding, and structured documentation.",
   },
   {
     slug: "sunday",
