@@ -1,7 +1,7 @@
 // Official roster per the MEBI Technology Company Profile (2026) "Leadership"
 // slide, plus the wider staff roster added later. Bios are sourced from the
-// MEBI Technology Website Team Profiles document; Tiana and Tomisin don't
-// have one yet and keep the placeholder.
+// MEBI Technology Website Team Profiles document; Tomisin doesn't have one
+// yet and keeps the placeholder.
 
 export type TeamMember = {
   slug: string;
@@ -13,7 +13,7 @@ export type TeamMember = {
    * Photos are cut-outs framed differently, so each gets a scale and a
    * vertical shift (% of card height) that lines the heads up at one size.
    */
-  frame?: { scale: number; y: number };
+  frame?: { scale: number; y: number; x?: number };
 };
 
 const PLACEHOLDER_BIO =
@@ -25,7 +25,7 @@ export const leadership: TeamMember[] = [
     name: "Moronkeji Oluwagbotemi",
     role: "Founder / CEO",
     photo: "/team/moronkeji-ceo-color.jpg",
-    frame: { scale: 1.05, y: -1.7 },
+    frame: { scale: 1.25, y: -8 },
     bio: "Moronkeji Oluwagbotemi is the Founder of Mebi Technology and a Master of Science holder in Software Engineering from Lead City University, having also earned a Bachelor of Science in Computer Science from McPherson University. He has professional experience spanning project management, IT infrastructure support, and digital marketing from organizations such as the International Institute of Tropical Agriculture (IITA) and Lead City University. He specializes in technical troubleshooting, system administration, problem-solving, and cross-functional team leadership, with a strong focus on delivering cutting-edge software solutions. He is passionate about driving target-oriented initiatives, building reliable IT environments, and leveraging technology to solve business problems.",
   },
   {
@@ -57,7 +57,7 @@ export const leadership: TeamMember[] = [
     name: "Emele-Ralph Kelechi",
     role: "Marketing Lead",
     photo: "/team/kc-marketing-lead-color-v2.jpg",
-    frame: { scale: 1.19, y: -20.4 },
+    frame: { scale: 1.19, y: -12, x: 10 },
     bio: "Emele-Ralph Kelechi is the Marketing Lead at Mebi Technology with experience owning brand strategy, integrated marketing plans, and cross-functional communications. She specializes in translating business objectives into structured content systems and high-growth digital campaigns, with strengths in social media management, brand positioning, and creative direction. She is passionate about connecting people with brands through creative execution, clear editorial calendars, and data-driven storytelling.",
   },
   {
@@ -72,7 +72,7 @@ export const leadership: TeamMember[] = [
     slug: "adeyemi-dennis",
     name: "Adeyinka Dennis",
     role: "Product Design Lead",
-    photo: "/team/dennis-product-design-lead.png",
+    photo: "/team/dennis-product-design-lead-v2.jpg",
     bio: "Adeyinka Dennis is the Lead Product Designer at Mebi Technology with experience owning the complete design process from product requirements and planning to QA and developer handoff. He specializes in turning business goals and user needs into intuitive interfaces, with strengths in user experience, problem-solving, and practical design contexts. He is passionate about creating simple, purposeful digital products that remove unnecessary user decisions.",
   },
   {
@@ -143,13 +143,6 @@ export const staff: TeamMember[] = [
     bio: "Hodewu Sunday is a Product Designer at MEBI Technology LTD with a strong background spanning regulatory compliance, inventory control, procurement management, quality assurance, and customer service. Holding a Bachelor of Arts in Fine and Applied Arts from Olabisi Onabanjo University, he brings a unique creative perspective to digital product development, bridging structured operational discipline with user-centered design, wireframing, and prototyping. He is passionate about crafting intuitive user experiences and maintaining streamlined, efficient operational workflows.",
   },
   {
-    slug: "tiana",
-    name: "Tiana",
-    role: "Product Designer",
-    photo: "/team/tiana-product-designer.png",
-    bio: PLACEHOLDER_BIO,
-  },
-  {
     slug: "tomisin",
     name: "Tomisin",
     role: "Cybersecurity Specialist",
@@ -160,7 +153,7 @@ export const staff: TeamMember[] = [
   {
     slug: "benjamin-christiana",
     name: "Benjamin Christiana",
-    role: "Customer Support & UI/UX",
+    role: "Product Designer",
     photo: "/team/benjamin-christiana.jpg",
     frame: { scale: 1.0, y: -10.1 },
     bio: "Benjamin Christiana is a customer support, administrative, and UI/UX professional with experience across telecommunications, travel, and retail operations. She specializes in resolving customer inquiries, streamlining administrative workflows, and designing user-centered digital products, with strengths in customer relationship management, office coordination, and Figma prototyping. She is passionate about enhancing user satisfaction through empathetic support, organized operations, and intuitive interface design.",
