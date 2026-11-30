@@ -105,7 +105,7 @@ export const staff: TeamMember[] = [
     name: "Banjo Ifeoluwa",
     role: "Social Media Manager",
     photo: "/team/ife-social-media-manager-v2.jpg",
-    frame: { scale: 1.1, y: 0, x: -2 },
+    frame: { scale: 1.1, y: 0, x: 1 },
     bio: "Banjo Ifeoluwa is a Social Media Manager at MEBI Technology with experience in social media content planning, content development, and brand communication. She specializes in organizing content calendars, writing audience-focused captions, and aligning social media initiatives with business objectives. A History and International Studies student at the University of Lagos and a graduate of the Hajime Digital Marketing programme, she is passionate about creative execution, strengthening brand visibility, and driving meaningful digital growth.",
   },
   {
