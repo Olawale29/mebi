@@ -25,7 +25,7 @@ export const leadership: TeamMember[] = [
     name: "Moronkeji Oluwagbotemi",
     role: "Founder / CEO",
     photo: "/team/moronkeji-ceo-color.jpg",
-    frame: { scale: 1.25, y: -8 },
+    frame: { scale: 1.25, y: -16 },
     bio: "Moronkeji Oluwagbotemi is the Founder of MEBI Technology and a Master of Science holder in Software Engineering from Lead City University, having also earned a Bachelor of Science in Computer Science from McPherson University. He has professional experience spanning project management, IT infrastructure support, and digital marketing from organizations such as the International Institute of Tropical Agriculture (IITA) and Lead City University. He specializes in technical troubleshooting, system administration, problem-solving, and cross-functional team leadership, with a strong focus on delivering cutting-edge software solutions. He is passionate about driving target-oriented initiatives, building reliable IT environments, and leveraging technology to solve business problems.",
   },
   {
@@ -90,7 +90,7 @@ export const staff: TeamMember[] = [
     name: "Odubona Temidayo",
     role: "Graphics Designer",
     photo: "/team/dayo-graphics-designer-v2.jpg",
-    frame: { scale: 1.2, y: 0, x: 10 },
+    frame: { scale: 1.1, y: 0, x: 4 },
     bio: "Odubona Temidayo is a creative professional with experience in graphic design, branding, photography, and videography. Through his work in digital media and clothing brands, he combines visual creativity with practical branding skills to develop engaging content and distinctive brand identities. He also holds a Higher National Diploma in Public Administration and is an Associate Chartered Public Administrator.",
   },
   {
@@ -105,7 +105,7 @@ export const staff: TeamMember[] = [
     name: "Banjo Ifeoluwa",
     role: "Social Media Manager",
     photo: "/team/ife-social-media-manager-v2.jpg",
-    frame: { scale: 1.2, y: 0, x: 10 },
+    frame: { scale: 1.1, y: 0, x: 4 },
     bio: "Banjo Ifeoluwa is a Social Media Manager at MEBI Technology with experience in social media content planning, content development, and brand communication. She specializes in organizing content calendars, writing audience-focused captions, and aligning social media initiatives with business objectives. A History and International Studies student at the University of Lagos and a graduate of the Hajime Digital Marketing programme, she is passionate about creative execution, strengthening brand visibility, and driving meaningful digital growth.",
   },
   {
