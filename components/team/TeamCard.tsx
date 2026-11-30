@@ -21,7 +21,7 @@ export function TeamCard({ member }: { member: TeamMember }) {
             style={
               member.frame
                 ? {
-                    transform: `translateY(${member.frame.y}%) scale(${member.frame.scale})`,
+                    transform: `translate(${member.frame.x ?? 0}%, ${member.frame.y}%) scale(${member.frame.scale})`,
                   }
                 : undefined
             }
