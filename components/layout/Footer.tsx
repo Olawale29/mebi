@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { footerNav } from "@/data/nav";
 import { company, socialLinks } from "@/data/company";
+import { services, pillars } from "@/data/services";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
@@ -73,15 +74,32 @@ export function Footer() {
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
               Services
             </h3>
-            <ul className="mt-5 space-y-3">
-              {footerNav.services.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className="text-white/70 hover:text-white">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <div className="mt-5 space-y-6">
+              {pillars.map((pillar) => {
+                const pillarServices = services.filter((s) => s.pillarSlug === pillar.slug);
+                if (pillarServices.length === 0) return null;
+
+                return (
+                  <div key={pillar.slug}>
+                    <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-white/35">
+                      {pillar.title}
+                    </p>
+                    <ul className="mt-2 space-y-2">
+                      {pillarServices.map((service) => (
+                        <li key={service.slug}>
+                          <Link
+                            href={`/services/${service.slug}`}
+                            className="text-sm text-white/70 hover:text-white"
+                          >
+                            {service.title}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
+            </div>
           </div>
           <div>
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
