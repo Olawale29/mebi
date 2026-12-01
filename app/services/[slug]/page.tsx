@@ -33,12 +33,7 @@ export async function generateMetadata({
 }
 
 const visuals: Record<string, "browser" | "phone" | "both" | null> = {
-  "web-development": "browser",
-  "software-development": "both",
-  "ui-ux-design": "phone",
-  "digital-transformation": null,
-  "maintenance-support": null,
-  "add-ons": null,
+  "custom-web-mobile-apps": "both",
 };
 
 export default async function ServiceDetailPage({

@@ -3,10 +3,21 @@
 // MEBI Technology Website Team Profiles document; Tomisin doesn't have one
 // yet and keeps the placeholder.
 
+export type Department =
+  | "Leadership"
+  | "Engineering"
+  | "Design"
+  | "Marketing"
+  | "Operations"
+  | "Legal"
+  | "Finance"
+  | "People";
+
 export type TeamMember = {
   slug: string;
   name: string;
   role: string;
+  department?: Department;
   bio?: string;
   photo?: string;
   /**
@@ -89,6 +100,7 @@ export const staff: TeamMember[] = [
     slug: "dayo",
     name: "Odubona Temidayo",
     role: "Graphics Designer",
+    department: "Design",
     photo: "/team/dayo-graphics-designer-v2.jpg",
     frame: { scale: 1.1, y: 0, x: -2 },
     bio: "Odubona Temidayo is a creative professional with experience in graphic design, branding, photography, and videography. Through his work in digital media and clothing brands, he combines visual creativity with practical branding skills to develop engaging content and distinctive brand identities. He also holds a Higher National Diploma in Public Administration and is an Associate Chartered Public Administrator.",
@@ -97,6 +109,7 @@ export const staff: TeamMember[] = [
     slug: "gbenga",
     name: "Timi Gbenga",
     role: "Developer",
+    department: "Engineering",
     photo: "/team/gbenga-developer.png",
     bio: "Timi Gbenga is a Frontend Developer with over three years of experience building and deploying web and mobile applications. He works with React, Next.js, TypeScript, and React Native to create responsive, engaging digital experiences. His work includes developing myQuest, a CBT preparation app with over 1,000 downloads, alongside projects spanning education, e-commerce, and real estate.",
   },
@@ -104,6 +117,7 @@ export const staff: TeamMember[] = [
     slug: "ife",
     name: "Banjo Ifeoluwa",
     role: "Social Media Manager",
+    department: "Marketing",
     photo: "/team/ife-social-media-manager-v2.jpg",
     frame: { scale: 1.1, y: 0, x: 1 },
     bio: "Banjo Ifeoluwa is a Social Media Manager at MEBI Technology with experience in social media content planning, content development, and brand communication. She specializes in organizing content calendars, writing audience-focused captions, and aligning social media initiatives with business objectives. A History and International Studies student at the University of Lagos and a graduate of the Hajime Digital Marketing programme, she is passionate about creative execution, strengthening brand visibility, and driving meaningful digital growth.",
@@ -112,6 +126,7 @@ export const staff: TeamMember[] = [
     slug: "ire",
     name: "Omotosho Ireoluwa",
     role: "Digital Marketing Officer",
+    department: "Marketing",
     photo: "/team/ire-digital-marketing-officer-v2.jpg",
     frame: { scale: 1.0, y: -10.1 },
     bio: "Omotosho Ireoluwa is a Digital Marketing Officer at MEBI Technology and a Mass Communication undergraduate at the University of Lagos with experience in social media management, brand positioning, audience engagement, and strategic communications. She specializes in campaign planning, SEO fundamentals, paid advertising, content strategy, and customer relationship management, with strengths in media team coordination and market research. She is passionate about developing effective digital strategies, building meaningful audience relationships, and helping brands connect with their target markets.",
@@ -120,6 +135,7 @@ export const staff: TeamMember[] = [
     slug: "joy",
     name: "Peter Joy",
     role: "Product Manager",
+    department: "Design",
     photo: "/team/joy-product-manager.png",
     bio: "Peter Joy is an aspiring Product Management professional with a background in UI/UX design, quality control, and research. She brings experience in understanding user needs, developing product roadmaps, prioritizing features, and collaborating with cross-functional teams. Her combined design and analytical skills support the development of practical, user-centered products that deliver value to both customers and businesses.",
   },
@@ -127,6 +143,7 @@ export const staff: TeamMember[] = [
     slug: "praise",
     name: "Praise Kolawole",
     role: "Developer",
+    department: "Engineering",
     photo: "/team/praise-developer.png",
     bio: "Praise Kolawole is a Software Engineering graduate from Bowen University with experience in developing responsive web and mobile applications. He specializes in React, TypeScript, Next.js, Angular, and React Native, with strengths in API integration, application development, and creating intuitive user experiences. He is passionate about solving problems and building reliable, user-friendly software.",
   },
@@ -134,6 +151,7 @@ export const staff: TeamMember[] = [
     slug: "semilore",
     name: "Bolarinwa Oluwasemilore",
     role: "Admin Officer",
+    department: "Operations",
     photo: "/team/semilore-admin-officer-v2.jpg",
     bio: "Bolarinwa Oluwasemilore is the Administrative Officer at MEBI Technology with experience providing operational support, coordinating team activities, and facilitating internal communication. She specializes in maintaining organizational records, coordinating meetings, and supporting smooth company workflows. She is proactive, detail-oriented, and passionate about keeping teams organized through effective administrative management, volunteer onboarding, and structured documentation.",
   },
@@ -141,6 +159,7 @@ export const staff: TeamMember[] = [
     slug: "sunday",
     name: "Hodewu Sunday",
     role: "Product Designer",
+    department: "Design",
     photo: "/team/sunday-product-designer.png",
     bio: "Hodewu Sunday is a Product Designer at MEBI Technology LTD with a strong background spanning regulatory compliance, inventory control, procurement management, quality assurance, and customer service. Holding a Bachelor of Arts in Fine and Applied Arts from Olabisi Onabanjo University, he brings a unique creative perspective to digital product development, bridging structured operational discipline with user-centered design, wireframing, and prototyping. He is passionate about crafting intuitive user experiences and maintaining streamlined, efficient operational workflows.",
   },
@@ -148,6 +167,7 @@ export const staff: TeamMember[] = [
     slug: "tomisin",
     name: "Tomisin",
     role: "Cybersecurity Specialist",
+    department: "Engineering",
     photo: "/team/tomisin-cybersecurity.png",
     frame: { scale: 0.9, y: -10.1 },
     bio: PLACEHOLDER_BIO,
@@ -156,6 +176,7 @@ export const staff: TeamMember[] = [
     slug: "benjamin-christiana",
     name: "Benjamin Christiana",
     role: "Product Designer",
+    department: "Design",
     photo: "/team/benjamin-christiana.jpg",
     frame: { scale: 1.0, y: -10.1 },
     bio: "Benjamin Christiana is a customer support, administrative, and UI/UX professional with experience across telecommunications, travel, and retail operations. She specializes in resolving customer inquiries, streamlining administrative workflows, and designing user-centered digital products, with strengths in customer relationship management, office coordination, and Figma prototyping. She is passionate about enhancing user satisfaction through empathetic support, organized operations, and intuitive interface design.",
