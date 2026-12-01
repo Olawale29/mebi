@@ -6,11 +6,11 @@ const today = {
   label: "Available now",
   title: "Tailored Digital Services",
   description:
-    "Custom software engineering and digital transformation for growing businesses and enterprises.",
+    "Software, brand and product capability — all delivered in-house, from strategy through to launch.",
   items: [
-    "Custom Web & Mobile Apps",
-    "Business Process Automation",
-    "Systems Integration & Consulting",
+    "Technology & Digital Solutions",
+    "Branding, Creative & Marketing",
+    "Products & Innovations",
   ],
 };
 
