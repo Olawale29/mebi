@@ -5,6 +5,7 @@ import { company, socialLinks } from "@/data/company";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
+import { services, pillars } from "@/data/services";
 import { NewsletterForm } from "@/components/NewsletterForm";
 
 export function Footer() {
@@ -56,7 +57,11 @@ export function Footer() {
                 {company.email}
               </a>
               {company.phones.map((phone) => (
-                <a key={phone} href={`tel:${phone.replace(/\s/g, "")}`} className="hover:text-white">
+                <a
+                  key={phone}
+                  href={`tel:${phone.replace(/\s/g, "")}`}
+                  className="hover:text-white"
+                >
                   {phone}
                 </a>
               ))}
@@ -73,15 +78,34 @@ export function Footer() {
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
               Services
             </h3>
-            <ul className="mt-5 space-y-3">
-              {footerNav.services.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className="text-white/70 hover:text-white">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <div className="mt-5 space-y-6">
+              {pillars.map((pillar) => {
+                const pillarServices = services.filter(
+                  (s) => s.pillarSlug === pillar.slug,
+                );
+                if (pillarServices.length === 0) return null;
+
+                return (
+                  <div key={pillar.slug}>
+                    <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-white/35">
+                      {pillar.title}
+                    </p>
+                    <ul className="mt-2 space-y-2">
+                      {pillarServices.map((service) => (
+                        <li key={service.slug}>
+                          <Link
+                            href={`/services/${service.slug}`}
+                            className="text-sm text-white/70 hover:text-white"
+                          >
+                            {service.title}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
+            </div>
           </div>
           <div>
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
@@ -90,7 +114,10 @@ export function Footer() {
             <ul className="mt-5 space-y-3">
               {footerNav.company.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="text-white/70 hover:text-white">
+                  <Link
+                    href={item.href}
+                    className="text-white/70 hover:text-white"
+                  >
                     {item.label}
                   </Link>
                 </li>
@@ -120,7 +147,9 @@ export function Footer() {
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
               Office
             </h3>
-            <p className="mt-5 text-sm leading-relaxed text-white/60">{company.address}</p>
+            <p className="mt-5 text-sm leading-relaxed text-white/60">
+              {company.address}
+            </p>
           </div>
         </div>
 
@@ -130,7 +159,11 @@ export function Footer() {
           </p>
           <div className="flex gap-6">
             {footerNav.legal.map((item) => (
-              <Link key={item.href} href={item.href} className="hover:text-white">
+              <Link
+                key={item.href}
+                href={item.href}
+                className="hover:text-white"
+              >
                 {item.label}
               </Link>
             ))}

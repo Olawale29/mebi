@@ -1,22 +1,45 @@
-import { services } from "@/data/services";
+import { services, pillars } from "@/data/services";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
-// Pulls live from data/services.ts so this never drifts out of sync with
-// the rate card — if pricing changes there, it updates here automatically.
-const featuredSlugs: { slug: string; label: string }[] = [
-  { slug: "web-development", label: "Websites" },
-  { slug: "software-development", label: "Software" },
-  { slug: "ui-ux-design", label: "UI/UX" },
-];
+// Short pillar labels for the compact hook (full titles are too long here)
+const PILLAR_LABELS: Record<string, string> = {
+  technology: "Tech & Software",
+  branding: "Brand & Marketing",
+  products: "Products & AI",
+};
 
-const featured = featuredSlugs
-  .map(({ slug, label }) => {
-    const service = services.find((s) => s.slug === slug);
-    return service ? { ...service, label } : null;
-  })
-  .filter((s): s is NonNullable<typeof s> => Boolean(s));
+// Parse "₦400,000" → 400000. Returns null for "Custom quote" etc.
+function parsePrice(price: string): number | null {
+  const cleaned = price.replace(/[₦,\s]/g, "");
+  const num = Number(cleaned);
+  return Number.isFinite(num) && num > 0 ? num : null;
+}
+
+// 400000 → "₦400k" · 2500000 → "₦2.5M"
+function formatShortPrice(n: number): string {
+  if (n >= 1_000_000) {
+    const m = n / 1_000_000;
+    return `₦${Number.isInteger(m) ? m : m.toFixed(1)}M`;
+  }
+  if (n >= 1_000) return `₦${Math.round(n / 1_000)}k`;
+  return `₦${n}`;
+}
+
+// For each pillar, find the lowest starting price across its services
+const pillarPrices = pillars.map((pillar) => {
+  const prices = services
+    .filter((s) => s.pillarSlug === pillar.slug)
+    .map((s) => parsePrice(s.startingPrice))
+    .filter((n): n is number => n !== null);
+
+  return {
+    slug: pillar.slug,
+    label: PILLAR_LABELS[pillar.slug] ?? pillar.title,
+    price: prices.length ? formatShortPrice(Math.min(...prices)) : "Custom",
+  };
+});
 
 export function PricingHook() {
   return (
@@ -29,7 +52,7 @@ export function PricingHook() {
             </p>
 
             <div className="grid grid-cols-3 gap-6 md:gap-10">
-              {featured.map((item) => (
+              {pillarPrices.map((item) => (
                 <div key={item.slug} className="flex flex-col">
                   <span className="whitespace-nowrap text-[11px] font-medium uppercase tracking-[0.1em] text-muted/80">
                     {item.label}
@@ -37,7 +60,7 @@ export function PricingHook() {
                   <span className="mt-1 text-nowrap">
                     <span className="text-xs text-muted">from </span>
                     <span className="text-lg font-semibold tracking-[-0.01em] text-primary md:text-xl">
-                      {item.shortPrice || item.startingPrice}
+                      {item.price}
                     </span>
                   </span>
                 </div>
