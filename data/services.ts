@@ -1,10 +1,5 @@
-// Pricing sourced from the MEBI Technology Rate Card (2026). All prices are
-// starting prices and may increase based on scope.
-//
-// RESTRUCTURED (2026): Services are now grouped under three pillars with
-// three core offerings each — nine services total.
-// ⚠️  Services tagged PLACEHOLDER do not have pricing from the source rate
-//     card and must be confirmed/updated before launch.
+// Pricing sourced from the MEBI Technology Rate Card (2026).
+// Official structure: Technology & Digital, Branding & Creative, Marketing & Growth.
 
 export type PricingTier = {
   name: string;
@@ -24,36 +19,33 @@ export type Pillar = {
 export const pillars: Pillar[] = [
   {
     slug: "technology",
-    title: "Technology & Digital Solutions",
+    title: "Technology & Digital",
     description:
-      "Custom software engineering and digital transformation for enterprise clients.",
+      "Websites, applications, business systems, automation and digital infrastructure.",
     coreOfferings: [
-      "Custom Web & Mobile Apps",
-      "Business Process Automation",
-      "Systems Integration & Consulting",
+      "Websites & Apps",
+      "UI/UX Design",
+      "Automation",
+      "Support & Add-ons",
     ],
   },
   {
     slug: "branding",
-    title: "Branding, Creative & Marketing",
+    title: "Branding & Creative",
     description:
-      "Brand identity, creative development and digital marketing strategies that drive growth.",
+      "Brand identity, strategy, and creative design that builds visibility and trust.",
     coreOfferings: [
-      "Brand Strategy & Positioning",
-      "Social Media & Digital Marketing",
-      "Content & Creative Direction",
+      "Visual Identity",
+      "Brand Strategy",
+      "Marketing Collateral",
     ],
   },
   {
-    slug: "products",
-    title: "Products & Innovations",
+    slug: "marketing",
+    title: "Marketing & Growth",
     description:
-      "Innovative SaaS platforms and AI-powered business solutions designed to simplify operations and drive productivity.",
-    coreOfferings: [
-      "SaaS & Digital Products",
-      "AI & Business Automation",
-      "Productivity & Collaboration",
-    ],
+      "Social media management, campaigns, content and growth planning to drive visibility.",
+    coreOfferings: ["Social Media Management", "Performance & Content"],
   },
 ];
 
@@ -74,25 +66,25 @@ export type Service = {
 };
 
 export const services: Service[] = [
-  // ═══ Pillar 1: Technology & Digital Solutions ═══
+  // ═══ PILLAR 1: TECHNOLOGY & DIGITAL ═══
   {
     number: "01",
-    slug: "custom-web-mobile-apps",
+    slug: "websites",
     pillarSlug: "technology",
-    title: "Custom Web & Mobile Apps",
+    title: "Websites",
     shortDescription:
-      "From starter sites to e-commerce, enterprise web apps and mobile products.",
-    heroHeadline: "Websites and apps built to perform.",
+      "From starter sites to e-commerce and corporate platforms.",
+    heroHeadline: "Websites built to perform.",
     heroSub:
-      "From starter sites to enterprise web apps and mobile products — responsive, fast, and engineered on modern stacks.",
-    startingPrice: "₦400,000",
-    shortPrice: "₦400k",
+      "Responsive, fast, and built on modern stacks — from starter sites to corporate platforms.",
+    startingPrice: "₦450,000",
+    shortPrice: "₦450k",
     tiers: [
       {
         name: "Starter Website",
-        price: "₦400,000",
+        price: "₦450,000",
         features: [
-          "1–5 pages",
+          "1-5 pages",
           "Responsive design",
           "Contact / WhatsApp integration",
           "Basic SEO",
@@ -101,7 +93,7 @@ export const services: Service[] = [
       {
         name: "Business Website",
         price: "₦750,000",
-        features: ["5–10 pages", "CMS", "Analytics", "Forms", "Deployment"],
+        features: ["5-10 pages", "CMS", "Analytics", "Forms", "Deployment"],
       },
       {
         name: "E-Commerce",
@@ -124,6 +116,22 @@ export const services: Service[] = [
           "QA & deployment",
         ],
       },
+    ],
+    note: "These prices are starting prices and may increase based on scope of work.",
+    cta: "Start a Website Project",
+  },
+  {
+    number: "02",
+    slug: "applications",
+    pillarSlug: "technology",
+    title: "Applications",
+    shortDescription: "Custom web apps, mobile apps and enterprise solutions.",
+    heroHeadline: "Software built around the problem you actually have.",
+    heroSub:
+      "Custom web applications, mobile apps and enterprise solutions — engineered from the ground up.",
+    startingPrice: "₦2,000,000",
+    shortPrice: "₦2M",
+    tiers: [
       {
         name: "Custom Web Application",
         price: "₦2,000,000",
@@ -146,7 +154,7 @@ export const services: Service[] = [
         ],
       },
       {
-        name: "Enterprise Solutions",
+        name: "Custom Software / Enterprise Solutions",
         price: "Custom quote",
         highlight: true,
         features: [
@@ -154,26 +162,68 @@ export const services: Service[] = [
         ],
       },
     ],
-    note: "Ongoing maintenance and support retainers are available as an add-on. UI/UX design can be scoped as part of any tier or standalone.",
-    cta: "Start a Website or App Project",
+    note: "These prices are starting prices and may increase based on scope of work.",
+    cta: "Start an Application Project",
   },
   {
-    number: "02",
-    slug: "business-process-automation",
+    number: "03",
+    slug: "ui-ux-design",
     pillarSlug: "technology",
-    title: "Business Process Automation",
+    title: "UI/UX Product Design",
     shortDescription:
-      "Workflows, CRM and back-office automation that removes manual, error-prone work.",
+      "Research, user flows, wireframes and polished interfaces.",
+    heroHeadline: "Design that makes complexity simple.",
+    heroSub:
+      "Research, information architecture, user flows and interfaces — validated before code.",
+    startingPrice: "₦100,000",
+    shortPrice: "₦100k",
+    tiers: [
+      {
+        name: "Landing Page Design",
+        price: "₦100,000",
+        features: ["Single-page design", "Responsive layout"],
+      },
+      {
+        name: "Design System",
+        price: "₦350,000",
+        features: ["Component library", "Design tokens", "Documentation"],
+      },
+      {
+        name: "Web App / Product Design",
+        price: "₦500,000",
+        features: ["Full flow design", "Prototyping"],
+      },
+      {
+        name: "Mobile App Design",
+        price: "₦500,000",
+        features: ["Full flow design", "Prototyping"],
+      },
+      {
+        name: "Product Design Retainer",
+        price: "₦300,000",
+        period: "per month",
+        features: ["Ongoing design support", "Continuous iteration"],
+      },
+    ],
+    note: "Packages may include research, user flows, wireframes, high-fidelity UI and prototypes.",
+    cta: "Start a Design Project",
+  },
+  {
+    number: "04",
+    slug: "automation",
+    pillarSlug: "technology",
+    title: "Automation & Digital Transformation",
+    shortDescription: "Workflows, CRM, AI tools and practical consulting.",
     heroHeadline: "Less busywork. More work that matters.",
     heroSub:
-      "We modernize the manual, error-prone parts of your business with workflow mapping, CRM and process automation.",
+      "We modernize the manual, error-prone parts of your business with workflows, CRM and AI.",
     startingPrice: "₦200,000",
     shortPrice: "₦200k",
     tiers: [
       {
         name: "Digital Transformation Consulting",
         price: "₦200,000",
-        features: ["Process assessment", "Transformation roadmap"],
+        features: ["Process assessment", "Roadmap"],
       },
       {
         name: "CRM / Workflow Implementation",
@@ -186,6 +236,11 @@ export const services: Service[] = [
         features: ["Workflow mapping", "Automation setup"],
       },
       {
+        name: "AI & Automation Solutions",
+        price: "₦350,000",
+        features: ["AI-powered tools", "Custom integrations"],
+      },
+      {
         name: "Custom Business Systems",
         price: "Custom quote",
         highlight: true,
@@ -196,317 +251,260 @@ export const services: Service[] = [
     cta: "Explore Automation",
   },
   {
-    number: "03",
-    slug: "systems-integration-consulting",
+    number: "05",
+    slug: "maintenance-support",
     pillarSlug: "technology",
-    title: "Systems Integration & Consulting",
+    title: "Maintenance & Support Retainers",
     shortDescription:
-      "API integrations, systems architecture and technical consulting across platforms.",
-    heroHeadline: "Your systems, working as one.",
+      "Monitoring, updates and security so you can stay focused.",
+    heroHeadline: "Launched isn't the finish line.",
     heroSub:
-      "API integrations, systems architecture and technical consulting — for teams running multiple platforms that need to talk to each other.",
+      "Monitoring, updates and security, so your product stays reliable long after launch.",
+    startingPrice: "₦50,000",
+    shortPrice: "₦50k",
+    startingPeriod: "/ month",
+    tiers: [
+      {
+        name: "Basic",
+        price: "₦50,000",
+        period: "per month",
+        features: [
+          "Website monitoring",
+          "Minor updates",
+          "Basic technical support",
+        ],
+      },
+      {
+        name: "Pro",
+        price: "₦100,000",
+        period: "per month",
+        features: [
+          "Priority support",
+          "Updates",
+          "Security checks",
+          "Content changes",
+        ],
+      },
+      {
+        name: "Business",
+        price: "₦200,000",
+        period: "per month",
+        features: [
+          "Priority support",
+          "Maintenance",
+          "Monitoring",
+          "Security",
+          "Development hours",
+        ],
+      },
+      {
+        name: "Enterprise",
+        price: "Custom",
+        highlight: true,
+        features: ["Dedicated support and SLA-based engagements"],
+      },
+    ],
+    cta: "Talk About a Retainer",
+  },
+  {
+    number: "06",
+    slug: "add-ons",
+    pillarSlug: "technology",
+    title: "Additional Services & Add-ons",
+    shortDescription: "Hosting, payments, analytics, SEO and training.",
+    heroHeadline: "The details that make a launch complete.",
+    heroSub:
+      "Hosting, payments, analytics, SEO and training — the add-ons that round out a project.",
+    startingPrice: "₦25,000",
+    shortPrice: "₦25k",
+    tiers: [
+      { name: "Domain / Hosting Setup", price: "₦25,000", features: [] },
+      { name: "SSL & Security Configuration", price: "₦25,000", features: [] },
+      { name: "Analytics Setup", price: "₦35,000", features: [] },
+      { name: "Payment Gateway Integration", price: "₦50,000", features: [] },
+      { name: "Content Upload / Migration", price: "₦50,000", features: [] },
+      { name: "Third-Party API Integration", price: "₦75,000", features: [] },
+      { name: "SEO Setup", price: "₦75,000", features: [] },
+      { name: "Training & Handover", price: "₦75,000", features: [] },
+    ],
+    note: "These prices are starting prices and may increase based on scope of work.",
+    cta: "Add This to My Project",
+  },
+
+  // ═══ PILLAR 2: BRANDING & CREATIVE ═══
+  // Grouped from the 8 line items on Page 9 of the Rate Card.
+  {
+    number: "07",
+    slug: "visual-identity",
+    pillarSlug: "branding",
+    title: "Visual Identity",
+    shortDescription:
+      "Logo design, full brand identity packages and comprehensive guidelines.",
+    heroHeadline: "An identity that means something.",
+    heroSub:
+      "Logo design, colour, typography and guidelines — built to make you recognizable and trusted.",
+    startingPrice: "₦100,000",
+    shortPrice: "₦100k",
+    tiers: [
+      {
+        name: "Logo Design",
+        price: "₦100,000",
+        features: ["Concepts, revisions and final files"],
+      },
+      {
+        name: "Brand Identity Package",
+        price: "₦250,000",
+        features: ["Logo, colours, typography, mini guidelines"],
+      },
+      {
+        name: "Brand Guidelines",
+        price: "₦350,000",
+        features: ["Full brand book with usage rules"],
+      },
+    ],
+    note: "These prices are starting prices and may increase based on scope of work.",
+    cta: "Start a Branding Project",
+  },
+  {
+    number: "08",
+    slug: "brand-strategy",
+    pillarSlug: "branding",
+    title: "Brand Strategy & Direction",
+    shortDescription:
+      "Positioning, voice, audience definition and creative direction.",
+    heroHeadline: "Strategy before aesthetics.",
+    heroSub:
+      "Positioning, voice, audience and creative direction — the foundation that makes your brand work.",
+    startingPrice: "₦150,000",
+    shortPrice: "₦150k",
+    tiers: [
+      {
+        name: "Creative Direction",
+        price: "₦150,000",
+        features: ["Content concepts and art direction"],
+      },
+      {
+        name: "Brand Strategy",
+        price: "₦200,000",
+        features: ["Positioning, voice and audience"],
+      },
+      {
+        name: "Pitch Deck Design",
+        price: "₦100,000",
+        features: ["Investor and company decks"],
+      },
+    ],
+    note: "These prices are starting prices and may increase based on scope of work.",
+    cta: "Start a Strategy Project",
+  },
+  {
+    number: "09",
+    slug: "marketing-collateral",
+    pillarSlug: "branding",
+    title: "Marketing Collateral",
+    shortDescription:
+      "Print and digital assets that carry the brand across every touchpoint.",
+    heroHeadline: "Creative that carries the brand.",
+    heroSub:
+      "Cards, brochures, social templates and graphics — the assets that keep your brand consistent.",
+    startingPrice: "₦50,000",
+    shortPrice: "₦50k",
+    tiers: [
+      {
+        name: "Collateral Design",
+        price: "₦50,000",
+        features: ["Cards, letterheads, flyers, brochures"],
+      },
+      {
+        name: "Social Media Creatives",
+        price: "₦75,000",
+        features: ["Template and graphics pack"],
+      },
+    ],
+    note: "These prices are starting prices and may increase based on scope of work.",
+    cta: "Start a Collateral Project",
+  },
+
+  // ═══ PILLAR 3: MARKETING & GROWTH ═══
+  {
+    number: "10",
+    slug: "social-media-management",
+    pillarSlug: "marketing",
+    title: "Social Media Management",
+    shortDescription:
+      "Monthly retainers for scheduling, engagement and community management.",
+    heroHeadline: "Consistent presence, managed.",
+    heroSub:
+      "Monthly retainers covering platforms, content calendars, engagement and reporting.",
+    startingPrice: "₦100,000",
+    shortPrice: "₦100k",
+    startingPeriod: "/ month",
+    tiers: [
+      {
+        name: "Social Starter",
+        price: "₦100,000",
+        period: "per month",
+        features: ["2 platforms", "Scheduled posts", "Basic reporting"],
+      },
+      {
+        name: "Social Growth",
+        price: "₦200,000",
+        period: "per month",
+        features: [
+          "3 platforms",
+          "Content calendar",
+          "Engagement",
+          "Monthly report",
+        ],
+      },
+      {
+        name: "Social Premium",
+        price: "₦350,000",
+        period: "per month",
+        features: ["Full management", "Campaigns", "Community", "Analytics"],
+      },
+    ],
+    note: "These prices are starting prices and may increase based on scope of work.",
+    cta: "Start a Social Project",
+  },
+  {
+    number: "11",
+    slug: "growth-performance",
+    pillarSlug: "marketing",
+    title: "Growth & Performance Marketing",
+    shortDescription:
+      "Strategy, content, paid ads and email/WhatsApp marketing.",
+    heroHeadline: "Marketing that earns attention.",
+    heroSub:
+      "Strategy, content, paid media and email setups — designed to grow audience and convert.",
     startingPrice: "₦75,000",
     shortPrice: "₦75k",
     tiers: [
       {
-        name: "Payment Gateway Integration",
-        price: "₦50,000",
-        features: ["Setup and configuration for one gateway"],
-      },
-      {
-        name: "Third-Party API Integration",
+        name: "Email / WhatsApp Marketing Setup",
         price: "₦75,000",
-        features: ["Connecting a single external service or API"],
+        features: ["Setup and basic automation"],
       },
       {
-        name: "Systems Architecture Review",
-        price: "Custom quote",
-        features: [
-          "Audit of current systems, bottlenecks and integration opportunities",
-        ],
-      },
-      {
-        name: "Enterprise Systems Integration",
-        price: "Custom quote",
-        highlight: true,
-        features: ["Multi-system integrations scoped to your architecture"],
-      },
-      {
-        name: "Technical Consulting Retainer",
-        price: "Custom quote",
-        period: "per month",
-        features: ["Ongoing architecture and technical strategy support"],
-      },
-    ],
-    cta: "Talk About Integration",
-  },
-
-  // ═══ Pillar 2: Branding, Creative & Marketing ═══
-  // ⚠️  PLACEHOLDER PRICING — no data from the source rate card.
-  {
-    number: "04",
-    slug: "brand-strategy-positioning",
-    pillarSlug: "branding",
-    title: "Brand Strategy & Positioning",
-    shortDescription:
-      "Brand identity, positioning and visual systems that set you apart.",
-    heroHeadline: "A brand that means something.",
-    heroSub:
-      "Brand identity, positioning and visual systems — built to make you recognizable, defensible and trusted.",
-    startingPrice: "₦300,000", // ⚠️ PLACEHOLDER
-    shortPrice: "₦300k",
-    tiers: [
-      {
-        name: "Brand Audit",
-        price: "₦300,000",
-        features: ["Review of current brand, positioning and perception"],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Brand Strategy",
-        price: "₦600,000",
-        features: ["Positioning", "Messaging framework", "Audience definition"],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Brand Identity System",
-        price: "₦1,200,000",
-        features: [
-          "Logo",
-          "Visual system",
-          "Colour and typography",
-          "Brand guidelines",
-        ],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Full Brand Rollout",
-        price: "Custom quote",
-        highlight: true,
-        features: [
-          "End-to-end brand system with collateral and digital assets",
-        ],
-      },
-    ],
-    note: "Brand engagements start with a discovery session to understand your market, audience and current positioning. Deliverables can be scoped individually or bundled into a full rollout.",
-    // ⚠️ PLACEHOLDER
-    cta: "Start a Brand Project",
-  },
-  {
-    number: "05",
-    slug: "social-media-digital-marketing",
-    pillarSlug: "branding",
-    title: "Social Media & Digital Marketing",
-    shortDescription:
-      "Strategy, campaign management and paid media that grows audience and revenue.",
-    heroHeadline: "Marketing that earns attention.",
-    heroSub:
-      "Strategy, content, campaign management and paid media — designed to grow audience, drive engagement and convert.",
-    startingPrice: "₦150,000", // ⚠️ PLACEHOLDER
-    shortPrice: "₦150k",
-    startingPeriod: "/ month",
-    tiers: [
-      {
-        name: "Social Media Starter",
+        name: "Paid Ads Management",
         price: "₦150,000",
         period: "per month",
-        features: [
-          "Content calendar",
-          "Caption writing",
-          "Posting and scheduling",
-        ],
-      }, // ⚠️ PLACEHOLDER
+        features: ["Campaign management (ad spend billed separately)"],
+      },
       {
-        name: "Social Media Growth",
-        price: "₦300,000",
+        name: "Content Creation (Copy and Video)",
+        price: "₦150,000",
         period: "per month",
-        features: [
-          "Content strategy",
-          "Creative direction",
-          "Community management",
-          "Reporting",
-        ],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Paid Media & Campaigns",
-        price: "Custom quote",
-        features: ["Meta, Google and TikTok campaign management"],
+        features: ["Monthly content batch"],
       },
       {
-        name: "Full Digital Marketing Retainer",
-        price: "Custom quote",
-        highlight: true,
-        features: ["Social, paid, SEO and content under one strategy"],
-      },
-    ],
-    note: "Retainers are month-to-month and can be paused with notice. Content, creative and ad spend are scoped separately; platform ad budgets are billed directly to you, not through MEBI.",
-
-    cta: "Start a Marketing Project",
-  },
-  {
-    number: "06",
-    slug: "content-creative-direction",
-    pillarSlug: "branding",
-    title: "Content & Creative Direction",
-    shortDescription:
-      "Copy, photography, video and creative systems that carry the brand.",
-    heroHeadline: "Creative that carries the brand.",
-    heroSub:
-      "Copy, photography, video and creative direction — the content systems that keep a brand consistent across every channel.",
-    startingPrice: "₦200,000", // ⚠️ PLACEHOLDER
-    shortPrice: "₦200k",
-    tiers: [
-      {
-        name: "Content Audit & Strategy",
+        name: "Marketing Strategy & Growth Plan",
         price: "₦200,000",
-        features: ["Review of existing content and creative direction"],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Content Production",
-        price: "₦450,000",
-        features: ["Photography, video or copy for a launch or campaign"],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Creative Direction Retainer",
-        price: "Custom quote",
-        period: "per month",
-        features: ["Ongoing creative direction and quality control"],
-      },
-      {
-        name: "Full Campaign Creative",
-        price: "Custom quote",
-        highlight: true,
-        features: ["End-to-end campaign concept, production and rollout"],
+        features: ["Comprehensive growth roadmap"],
       },
     ],
-    note: "Production costs for photography, video and external talent are quoted separately based on shoot scale and location. Creative direction retainers include regular review sessions and quality control across all channels.",
-    // ⚠️ PLACEHOLDER
-    cta: "Start a Creative Project",
-  },
-
-  // ═══ Pillar 3: Products & Innovations ═══
-  {
-    number: "07",
-    slug: "saas-digital-products",
-    pillarSlug: "products",
-    title: "SaaS & Digital Products",
-    shortDescription:
-      "End-to-end SaaS design and build — from MVP to production platform.",
-    heroHeadline: "From idea to SaaS.",
-    heroSub:
-      "End-to-end SaaS design and build — from MVP and validation through to a production platform.",
-    startingPrice: "₦2,500,000", // ⚠️ PLACEHOLDER
-    shortPrice: "₦2.5M",
-    tiers: [
-      {
-        name: "MVP Build",
-        price: "₦2,500,000",
-        features: [
-          "Core product scope",
-          "Design + build",
-          "Deployment",
-          "Validation-ready",
-        ],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Production SaaS Build",
-        price: "₦6,000,000",
-        features: [
-          "Multi-tenant architecture",
-          "Billing",
-          "Admin dashboards",
-          "QA",
-        ],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Enterprise SaaS",
-        price: "Custom quote",
-        highlight: true,
-        features: ["Scoped to your users, integrations and compliance needs"],
-      },
-    ],
-    note: "SaaS builds are scoped in phases — discovery and architecture first, then build. Pricing depends on user volume, integrations, billing requirements and compliance needs.",
-    // ⚠️ PLACEHOLDER
-    cta: "Start a SaaS Project",
-  },
-  {
-    number: "08",
-    slug: "ai-business-automation",
-    pillarSlug: "products",
-    title: "AI & Business Automation",
-    shortDescription:
-      "AI-powered tools, chatbots and automations that remove repetitive work.",
-    heroHeadline: "AI that does the work.",
-    heroSub:
-      "AI-powered tools, chatbots and automations that remove repetitive work and give your team back their time.",
-    startingPrice: "₦350,000",
-    shortPrice: "₦350k",
-    tiers: [
-      {
-        name: "AI Chatbot / Support Assistant",
-        price: "₦350,000",
-        features: [
-          "Customer-facing chat assistant",
-          "Knowledge base integration",
-        ],
-      },
-      {
-        name: "AI Content / Document Automation",
-        price: "Custom quote",
-        features: [
-          "Automated document generation, summarization or classification",
-        ],
-      },
-      {
-        name: "AI Workflow Integration",
-        price: "Custom quote",
-        features: ["AI-powered automation inside existing tools and workflows"],
-      },
-      {
-        name: "Custom AI Solutions",
-        price: "Custom quote",
-        highlight: true,
-        features: ["Scoped to your data, integrations and use case"],
-      },
-    ],
-    note: "AI engagements are scoped individually — pricing depends on the underlying models, integrations and data requirements.",
-
-    cta: "Explore AI Solutions",
-  },
-  {
-    number: "09",
-    slug: "productivity-collaboration",
-    pillarSlug: "products",
-    title: "Productivity & Collaboration",
-    shortDescription:
-      "Internal tools and collaboration platforms that help teams work better together.",
-    heroHeadline: "Tools your team will actually use.",
-    heroSub:
-      "Internal tools and collaboration platforms — designed around how your team actually works.",
-    startingPrice: "₦1,500,000", // ⚠️ PLACEHOLDER
-    shortPrice: "₦1.5M",
-    tiers: [
-      {
-        name: "Internal Tools Build",
-        price: "₦1,500,000",
-        features: ["Scoped internal tool for a single team or workflow"],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Collaboration Platform",
-        price: "₦3,500,000",
-        features: [
-          "Multi-team collaboration platform",
-          "Permissions",
-          "Integrations",
-        ],
-      }, // ⚠️ PLACEHOLDER
-      {
-        name: "Custom Platform",
-        price: "Custom quote",
-        highlight: true,
-        features: ["Scoped to your teams, data and workflows"],
-      },
-    ],
-    note: "Internal tools are scoped to your team size, workflows and existing systems. We start with a single-team pilot before rolling out across the organization.",
-    // ⚠️ PLACEHOLDER
-    cta: "Start a Productivity Project",
+    note: "These prices are starting prices and may increase based on scope of work.",
+    cta: "Start a Growth Project",
   },
 ];
 
