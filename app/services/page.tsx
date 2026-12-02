@@ -54,11 +54,13 @@ export default function ServicesPage() {
                   </div>
 
                   {/* Service cards for this pillar */}
-                  {pillarServices.map((service, i) => (
-                    <Reveal key={service.slug} delay={0.04 * i}>
-                      <ServiceCard service={service} />
-                    </Reveal>
-                  ))}
+                  <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    {pillarServices.map((service, i) => (
+                      <Reveal key={service.slug} delay={0.04 * i}>
+                        <ServiceCard service={service} />
+                      </Reveal>
+                    ))}
+                  </div>
                 </div>
               );
             })}
