@@ -6,8 +6,8 @@ import { Reveal } from "@/components/ui/Reveal";
 // Short pillar labels for the compact hook (full titles are too long here)
 const PILLAR_LABELS: Record<string, string> = {
   technology: "Tech & Software",
-  branding: "Brand & Marketing",
-  products: "Products & AI",
+  branding: "Brand & Creative",
+  marketing: "Marketing & Growth",
 };
 
 // Parse "₦400,000" → 400000. Returns null for "Custom quote" etc.

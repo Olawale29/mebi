@@ -6,11 +6,11 @@ const today = {
   label: "Available now",
   title: "Tailored Digital Services",
   description:
-    "Software, brand and product capability — all delivered in-house, from strategy through to launch.",
+    "Software, brand and marketing capability — all delivered in-house, from strategy through to launch.",
   items: [
-    "Technology & Digital Solutions",
-    "Branding, Creative & Marketing",
-    "Products & Innovations",
+    "Technology & Digital",
+    "Branding & Creative",
+    "Marketing & Growth",
   ],
 };
 

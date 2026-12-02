@@ -100,7 +100,7 @@ export const staff: TeamMember[] = [
     slug: "dayo",
     name: "Odubona Temidayo",
     role: "Graphics Designer",
-    department: "Design",
+    department: "Marketing",
     photo: "/team/dayo-graphics-designer-v2.jpg",
     frame: { scale: 1.1, y: 0, x: -2 },
     bio: "Odubona Temidayo is a creative professional with experience in graphic design, branding, photography, and videography. Through his work in digital media and clothing brands, he combines visual creativity with practical branding skills to develop engaging content and distinctive brand identities. He also holds a Higher National Diploma in Public Administration and is an Associate Chartered Public Administrator.",
