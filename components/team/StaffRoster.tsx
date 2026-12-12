@@ -30,7 +30,7 @@ const DEPARTMENT_LABELS: Record<Department, string> = {
 };
 
 export function StaffRoster({ staff }: { staff: TeamMember[] }) {
-  const [expanded, setExpanded] = useState(false);
+  const [expanded, setExpanded] = useState(true);
 
   if (staff.length === 0) return null;
 
